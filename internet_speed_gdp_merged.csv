@@ -1,0 +1,209 @@
+Country,ISO3,Continent,Region,Sub_region,Speed_region,GDP_per_capita_USD,GDP_year,Mean_download_Mbps,Speed_rank_2024,Unique_IPs_tested,Total_tests
+Afghanistan,AFG,Asia,Asia,Southern Asia,Asia (Ex. Near East),357.38,2022,3.11,224,15161,102824
+Albania,ALB,Europe,Europe,Southern Europe,Eastern Europe,9527.75,2023,29.87,128,18421,692000
+Algeria,DZA,Africa,Africa,Northern Africa,Northern Africa,5196.65,2023,12.35,183,374332,675687
+American Samoa,ASM,Oceania,Oceania,Polynesia,Oceania,18017.46,2022,16.17,161,227,2298
+Andorra,AND,Europe,Europe,Southern Europe,Western Europe,46102.62,2023,199.89,6,1879,13629
+Angola,AGO,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,2305.39,2023,12.79,180,13234,32458
+Antigua and Barbuda,ATG,North America,Americas,Latin America and the Caribbean,Caribbean,21787.1,2023,32.98,124,1333,6466
+Argentina,ARG,South America,Americas,Latin America and the Caribbean,South America,14067.06,2023,59.7,80,1462459,6294517
+Armenia,ARM,Asia,Asia,Western Asia,Cis (Former Ussr),8167.91,2023,26.78,135,25141,107741
+Aruba,ABW,North America,Americas,Latin America and the Caribbean,Caribbean,33032.41,2022,67.06,70,7122,35457
+Australia,AUS,Oceania,Oceania,Australia and New Zealand,Oceania,64659.87,2023,77.99,55,7375095,29965497
+Austria,AUT,Europe,Europe,Western Europe,Western Europe,56509.82,2023,64.96,73,1728583,6971582
+Azerbaijan,AZE,Asia,Asia,Western Asia,Cis (Former Ussr),7125.91,2023,13.85,170,53752,237243
+"Bahamas, The",BHS,North America,Americas,Latin America and the Caribbean,Caribbean,35896.51,2023,72.34,64,5834,37998
+Bahrain,BHR,Asia,Asia,Western Asia,Near East,27395.93,2023,67.16,69,12206,52659
+Bangladesh,BGD,Asia,Asia,Southern Asia,Asia (Ex. Near East),2551.02,2023,9.22,197,159140,2633091
+Barbados,BRB,North America,Americas,Latin America and the Caribbean,Caribbean,22645.23,2023,97.27,44,3625,33400
+Belarus,BLR,Europe,Europe,Eastern Europe,Cis (Former Ussr),7829.05,2023,45.81,106,28303,92175
+Belgium,BEL,Europe,Europe,Western Europe,Western Europe,53668.89,2023,124.78,27,1802381,5599620
+Belize,BLZ,North America,Americas,Latin America and the Caribbean,Central America,7982.13,2023,41.72,115,3671,15029
+Benin,BEN,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,1394.18,2023,15.54,163,4055,18886
+Bermuda,BMU,North America,Americas,Northern America,Northern America,120897.31,2022,107.4,37,6288,59091
+Bhutan,BTN,Asia,Asia,Southern Asia,Asia (Ex. Near East),3711.33,2022,21.24,144,1571,4355
+Bolivia,BOL,South America,Americas,Latin America and the Caribbean,South America,3744.63,2023,20.14,148,69051,305833
+Bosnia and Herzegovina,BIH,Europe,Europe,Southern Europe,Eastern Europe,8494.28,2023,45.51,108,19508,55666
+Botswana,BWA,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,7820.1,2023,29.52,130,2644,70899
+Brazil,BRA,South America,Americas,Latin America and the Caribbean,South America,10294.87,2023,92.83,47,25205167,73634358
+Brunei Darussalam,BRN,Asia,Asia,South-eastern Asia,Asia (Ex. Near East),32962.91,2023,62.61,77,3694,20592
+Bulgaria,BGR,Europe,Europe,Eastern Europe,Eastern Europe,15757.83,2023,67.47,67,131838,975107
+Burkina Faso,BFA,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,882.69,2023,15.91,162,10833,36702
+Burundi,BDI,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,193.01,2023,6.07,210,732,1969
+Cabo Verde,CPV,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,4953.28,2023,11.44,187,2458,7310
+Cambodia,KHM,Asia,Asia,South-eastern Asia,Asia (Ex. Near East),1823.52,2023,24.54,140,23972,133156
+Cameroon,CMR,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,1689.85,2023,7.97,202,6813,31705
+Canada,CAN,North America,Americas,Northern America,Northern America,53436.56,2023,152.25,17,9956564,36319951
+Cayman Islands,CYM,North America,Americas,Latin America and the Caribbean,Caribbean,92202.15,2022,118.83,29,10202,52238
+Central African Republic,CAF,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,495.98,2023,4.08,222,101,523
+Chad,TCD,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,680.64,2023,10.47,192,668,1858
+Chile,CHL,South America,Americas,Latin America and the Caribbean,South America,17067.81,2023,100.66,42,547391,1928329
+China,CHN,Asia,Asia,Eastern Asia,Asia (Ex. Near East),12614.06,2023,37.56,118,172463,568072
+Colombia,COL,South America,Americas,Latin America and the Caribbean,South America,6948.24,2023,53.87,88,863052,4042790
+Comoros,COM,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,1590.31,2023,8.38,200,159,961
+"Congo, Dem. Rep.",COD,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,627.5,2023,12.81,179,6430,19969
+"Congo, Rep.",COG,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,2477.98,2023,16.25,160,5595,25208
+Costa Rica,CRI,North America,Americas,Latin America and the Caribbean,Central America,16942.03,2023,53.39,89,41771,239791
+Cote d'Ivoire,CIV,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,2528.07,2023,17.67,156,18138,60828
+Croatia,HRV,Europe,Europe,Southern Europe,Eastern Europe,21423.72,2023,38.52,116,46432,586926
+Cuba,CUB,North America,Americas,Latin America and the Caribbean,Caribbean,9605.26,2020,4.49,220,8846,21265
+Curacao,CUW,North America,Americas,Latin America and the Caribbean,Caribbean,20048.4,2022,49.61,98,10551,51197
+Cyprus,CYP,Europe,Asia,Western Asia,Near East,23962.97,2023,51.53,95,127646,726417
+Czechia,CZE,Europe,Europe,Eastern Europe,Eastern Europe,30454.44,2023,74.41,58,499509,3061709
+Denmark,DNK,Europe,Europe,Northern Europe,Western Europe,67967.38,2023,210.51,5,53750,465568
+Djibouti,DJI,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,3554.84,2023,7.21,208,1541,3744
+Dominica,DMA,North America,Americas,Latin America and the Caribbean,Caribbean,9833.0,2023,47.9,103,909,1854
+Dominican Republic,DOM,North America,Americas,Latin America and the Caribbean,Caribbean,10717.63,2023,48.05,102,128111,406633
+Ecuador,ECU,South America,Americas,Latin America and the Caribbean,South America,6609.8,2023,45.54,107,137730,610711
+"Egypt, Arab Rep.",EGY,Africa,Africa,Northern Africa,Northern Africa,3456.79,2023,12.64,181,565025,942899
+El Salvador,SLV,North America,Americas,Latin America and the Caribbean,Central America,5391.07,2023,35.9,122,22498,120086
+Equatorial Guinea,GNQ,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,6558.38,2023,5.27,216,373,3966
+Eritrea,ERI,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,688.68,2011,4.61,219,147,632
+Estonia,EST,Europe,Europe,Northern Europe,Baltics,29734.56,2023,113.1,33,12540,76475
+Eswatini,SWZ,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,3736.56,2023,37.23,120,1585,6660
+Ethiopia,ETH,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,1272.02,2023,4.45,221,26898,212001
+Faroe Islands,FRO,Europe,Europe,Northern Europe,Western Europe,65969.05,2022,56.61,84,355,1007
+Fiji,FJI,Oceania,Oceania,Melanesia,Oceania,5945.82,2023,13.28,174,3702,26487
+Finland,FIN,Europe,Europe,Northern Europe,Western Europe,53759.31,2023,95.13,46,126672,717964
+France,FRA,Europe,Europe,Western Europe,Western Europe,44329.42,2023,176.97,9,11296869,26782068
+French Polynesia,PYF,Oceania,Oceania,Polynesia,Oceania,20738.65,2022,14.15,168,23017,60447
+Gabon,GAB,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,8256.69,2023,14.85,165,14596,30884
+"Gambia, The",GMB,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,867.32,2023,5.33,214,3408,12132
+Georgia,GEO,Asia,Asia,Western Asia,Cis (Former Ussr),8218.46,2023,20.83,146,24282,77803
+Germany,DEU,Europe,Europe,Western Europe,Western Europe,53502.54,2023,87.77,49,30761187,72422077
+Ghana,GHA,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,2260.29,2023,16.59,159,73386,810061
+Greece,GRC,Europe,Europe,Southern Europe,Eastern Europe,22888.28,2023,72.54,61,210319,586835
+Greenland,GRL,North America,Americas,Northern America,Northern America,57116.3,2021,42.69,111,481,22344
+Grenada,GRD,North America,Americas,Latin America and the Caribbean,Caribbean,11277.1,2023,72.49,62,707,3903
+Guam,GUM,Oceania,Oceania,Micronesia,Oceania,41833.15,2022,36.4,121,2788,19761
+Guatemala,GTM,North America,Americas,Latin America and the Caribbean,Central America,5630.42,2023,37.34,119,40548,199486
+Guinea,GIN,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,1639.12,2023,8.55,199,1918,8152
+Guinea-Bissau,GNB,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,913.21,2023,5.63,212,533,1417
+Guyana,GUY,South America,Americas,Latin America and the Caribbean,South America,20313.72,2023,28.57,131,5361,18223
+Haiti,HTI,North America,Americas,Latin America and the Caribbean,Caribbean,1705.78,2023,13.21,177,7010,23523
+Honduras,HND,North America,Americas,Latin America and the Caribbean,Central America,3231.66,2023,21.77,143,20604,126392
+"Hong Kong SAR, China",HKG,Asia,Asia,Eastern Asia,Asia (Ex. Near East),50696.59,2023,138.18,24,69498,844805
+Hungary,HUN,Europe,Europe,Eastern Europe,Eastern Europe,22141.87,2023,112.15,34,76310,805109
+Iceland,ISL,Europe,Europe,Northern Europe,Western Europe,80433.0,2023,279.55,1,4485,49354
+India,IND,Asia,Asia,Southern Asia,Asia (Ex. Near East),2468.53,2023,65.51,72,119063180,384191175
+Indonesia,IDN,Asia,Asia,South-eastern Asia,Asia (Ex. Near East),4876.31,2023,19.54,151,6924558,69050606
+"Iran, Islamic Rep.",IRN,Asia,Asia,Southern Asia,Asia (Ex. Near East),4431.19,2023,9.72,195,81846,125171
+Iraq,IRQ,Asia,Asia,Western Asia,Near East,5565.13,2023,10.39,193,112908,736507
+Ireland,IRL,Europe,Europe,Northern Europe,Western Europe,102725.32,2023,102.96,40,1581259,8058538
+Isle of Man,IMN,Europe,Europe,Northern Europe,Western Europe,94299.97,2021,116.58,32,1833,27966
+Israel,ISR,Asia,Asia,Western Asia,Near East,51771.91,2023,153.61,16,83051,323358
+Italy,ITA,Europe,Europe,Southern Europe,Western Europe,38228.04,2023,72.45,63,9327926,42084217
+Jamaica,JAM,North America,Americas,Latin America and the Caribbean,Caribbean,6839.73,2023,62.13,79,12807,51013
+Japan,JPN,Asia,Asia,Eastern Asia,Asia (Ex. Near East),33834.39,2023,139.53,23,16040685,45727031
+Jordan,JOR,Asia,Asia,Western Asia,Near East,4442.06,2023,42.46,113,57996,155939
+Kazakhstan,KAZ,Asia,Asia,Central Asia,Cis (Former Ussr),12858.82,2023,13.92,169,141328,563859
+Kenya,KEN,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,1941.5,2023,13.69,172,509457,9341908
+"Korea, Rep.",KOR,Asia,Asia,Eastern Asia,Asia (Ex. Near East),33121.37,2023,172.53,11,806303,2708620
+Kuwait,KWT,Asia,Asia,Western Asia,Near East,33331.59,2023,58.89,81,28909,81438
+Kyrgyz Republic,KGZ,Asia,Asia,Central Asia,Cis (Former Ussr),1970.16,2023,11.31,188,12619,42434
+Lao PDR,LAO,Asia,Asia,South-eastern Asia,Asia (Ex. Near East),2066.95,2023,25.14,139,6728,23361
+Latvia,LVA,Europe,Europe,Northern Europe,Baltics,23160.19,2023,95.5,45,11526,53258
+Lebanon,LBN,Asia,Asia,Western Asia,Near East,3654.36,2022,9.67,196,20936,160591
+Lesotho,LSO,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,885.17,2023,20.71,147,949,1696
+Liberia,LBR,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,788.64,2023,12.45,182,1050,6001
+Libya,LBY,Africa,Africa,Northern Africa,Northern Africa,6911.32,2023,8.37,201,15699,90932
+Liechtenstein,LIE,Europe,Europe,Western Europe,Western Europe,186480.0,2022,222.98,4,1253,4507
+Lithuania,LTU,Europe,Europe,Northern Europe,Baltics,27105.73,2023,110.74,36,21275,96827
+Luxembourg,LUX,Europe,Europe,Western Europe,Western Europe,128678.19,2023,76.64,56,12661,273529
+"Macao SAR, China",MAC,Asia,Asia,Eastern Asia,Asia (Ex. Near East),69330.94,2023,234.74,3,2466,11208
+Madagascar,MDG,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,513.9,2023,22.57,142,54110,402073
+Malawi,MWI,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,667.36,2023,13.14,178,3854,11361
+Malaysia,MYS,Asia,Asia,South-eastern Asia,Asia (Ex. Near East),11377.48,2023,82.38,52,370247,1289072
+Maldives,MDV,Asia,Asia,Southern Asia,Asia (Ex. Near East),12547.67,2023,27.26,133,3543,17467
+Mali,MLI,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,879.5,2023,7.66,205,8050,27549
+Malta,MLT,Europe,Europe,Southern Europe,Western Europe,37914.27,2023,141.07,21,6997,51081
+Marshall Islands,MHL,Oceania,Oceania,Micronesia,Oceania,7314.5,2023,26.84,134,397,1983
+Mauritania,MRT,Africa,Africa,Sub-Saharan Africa,Northern Africa,2081.17,2023,10.94,190,4120,20764
+Mauritius,MUS,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,11530.18,2023,31.12,127,9985,45224
+Mexico,MEX,North America,Americas,Latin America and the Caribbean,Central America,13788.27,2023,44.73,110,5617368,17424061
+"Micronesia, Fed. Sts.",FSM,Oceania,Oceania,Micronesia,Oceania,4084.17,2023,5.32,215,225,1095
+Moldova,MDA,Europe,Europe,Eastern Europe,Eastern Europe,6729.41,2023,73.84,60,14737,50752
+Monaco,MCO,Europe,Europe,Western Europe,Western Europe,225630.04,2022,173.79,10,1742,11549
+Mongolia,MNG,Asia,Asia,Eastern Asia,Asia (Ex. Near East),5708.52,2023,19.14,152,10909,66818
+Montenegro,MNE,Europe,Europe,Southern Europe,Eastern Europe,11875.22,2023,73.93,59,6087,24196
+Morocco,MAR,Africa,Africa,Northern Africa,Northern Africa,3741.71,2023,19.61,150,2516469,13761151
+Mozambique,MOZ,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,613.19,2023,14.15,167,71224,390042
+Myanmar,MMR,Asia,Asia,South-eastern Asia,Asia (Ex. Near East),1197.31,2023,13.28,175,63816,335911
+Namibia,NAM,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,4168.29,2023,11.48,186,7458,19105
+Nepal,NPL,Asia,Asia,Southern Asia,Asia (Ex. Near East),1377.63,2023,25.97,136,101672,326320
+Netherlands,NLD,Europe,Europe,Western Europe,Western Europe,62545.03,2023,188.49,7,1711954,8212415
+New Caledonia,NCL,Oceania,Oceania,Melanesia,Oceania,33516.36,2022,50.61,97,8835,41883
+New Zealand,NZL,Oceania,Oceania,Australia and New Zealand,Oceania,48743.4,2023,124.01,28,730048,3805985
+Nicaragua,NIC,North America,Americas,Latin America and the Caribbean,Central America,2612.87,2023,33.85,123,14253,99467
+Niger,NER,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,642.94,2023,4.97,217,1399,4941
+Nigeria,NGA,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,1592.11,2023,27.62,132,163703,3007669
+North Macedonia,MKD,Europe,Europe,Southern Europe,Eastern Europe,8075.89,2023,79.09,54,12340,35347
+Northern Mariana Islands,MNP,Oceania,Oceania,Micronesia,Oceania,18052.52,2020,29.8,129,254,758
+Norway,NOR,Europe,Europe,Northern Europe,Western Europe,87961.67,2023,140.56,22,633255,2017973
+Oman,OMN,Asia,Asia,Western Asia,Near East,21427.35,2023,57.85,82,55383,147168
+Pakistan,PAK,Asia,Asia,Southern Asia,Asia (Ex. Near East),1367.12,2023,7.85,203,337048,946186
+Palau,PLW,Oceania,Oceania,Micronesia,Oceania,14837.3,2023,10.01,194,173,489
+Panama,PAN,North America,Americas,Latin America and the Caribbean,Central America,18700.81,2023,62.43,78,28613,138617
+Papua New Guinea,PNG,Oceania,Oceania,Melanesia,Oceania,2977.25,2023,15.52,164,1224,5499
+Paraguay,PRY,South America,Americas,Latin America and the Caribbean,South America,6276.35,2023,45.1,109,28520,89809
+Peru,PER,South America,Americas,Latin America and the Caribbean,South America,7906.59,2023,63.28,76,649950,3493073
+Philippines,PHL,Asia,Asia,South-eastern Asia,Asia (Ex. Near East),3804.87,2023,52.07,92,5187332,43750496
+Poland,POL,Europe,Europe,Eastern Europe,Eastern Europe,22111.96,2023,104.36,39,636823,2646471
+Portugal,PRT,Europe,Europe,Southern Europe,Western Europe,27138.9,2023,116.91,31,1520682,4898745
+Puerto Rico,PRI,North America,Americas,Latin America and the Caribbean,Caribbean,36800.84,2023,118.54,30,63788,277959
+Qatar,QAT,Asia,Asia,Western Asia,Near East,88724.45,2022,101.72,41,29862,93360
+Romania,ROU,Europe,Europe,Eastern Europe,Eastern Europe,18414.64,2023,105.46,38,90034,528531
+Russian Federation,RUS,Europe,Europe,Eastern Europe,Cis (Former Ussr),14054.62,2023,67.43,68,380859,1388643
+Rwanda,RWA,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,1010.27,2023,32.69,126,8161,26592
+Samoa,WSM,Oceania,Oceania,Polynesia,Oceania,4311.31,2023,17.82,155,198,586
+San Marino,SMR,Europe,Europe,Southern Europe,Western Europe,54168.6,2021,143.2,20,452,3377
+Sao Tome and Principe,STP,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,2612.89,2023,17.45,157,1007,2298
+Saudi Arabia,SAU,Asia,Asia,Western Asia,Near East,31676.45,2023,37.65,117,551055,1024487
+Senegal,SEN,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,1715.61,2023,12.16,184,40398,120660
+Serbia,SRB,Europe,Europe,Southern Europe,Eastern Europe,11352.11,2023,86.36,50,530813,3786018
+Seychelles,SYC,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,17879.24,2023,20.09,149,1545,6872
+Sierra Leone,SLE,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,450.31,2023,7.24,207,1840,11550
+Singapore,SGP,Asia,Asia,South-eastern Asia,Asia (Ex. Near East),84734.26,2023,134.43,26,969997,7236979
+Sint Maarten (Dutch part),SXM,North America,Americas,Latin America and the Caribbean,Caribbean,37969.68,2023,18.17,154,5555,19108
+Slovak Republic,SVK,Europe,Europe,Eastern Europe,Eastern Europe,24470.24,2023,145.19,19,29044,214502
+Slovenia,SVN,Europe,Europe,Southern Europe,Eastern Europe,32170.73,2023,90.4,48,18604,105606
+Solomon Islands,SLB,Oceania,Oceania,Melanesia,Oceania,2039.1,2023,11.54,185,156,1738
+Somalia,SOM,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,636.2,2023,6.64,209,4376,53334
+South Africa,ZAF,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,5976.39,2023,42.42,114,2035548,19544418
+South Sudan,SSD,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,1080.15,2015,7.47,206,712,3205
+Spain,ESP,Europe,Europe,Southern Europe,Western Europe,32691.05,2023,148.63,18,4381935,24028040
+Sri Lanka,LKA,Asia,Asia,Southern Asia,Asia (Ex. Near East),3827.96,2023,18.45,153,67731,144878
+St. Kitts and Nevis,KNA,North America,Americas,Latin America and the Caribbean,Caribbean,23034.2,2023,71.96,65,713,4561
+St. Lucia,LCA,North America,Americas,Latin America and the Caribbean,Caribbean,14055.42,2023,56.84,83,1229,6576
+St. Martin (French part),MAF,North America,Americas,Latin America and the Caribbean,Caribbean,21668.38,2021,56.0,86,3150,10299
+St. Vincent and the Grenadines,VCT,North America,Americas,Latin America and the Caribbean,Caribbean,10520.44,2023,52.14,91,718,2388
+Sudan,SDN,Africa,Africa,Northern Africa,Sub-Saharan Africa,2184.67,2023,4.02,223,3730,7578
+Suriname,SUR,South America,Americas,Latin America and the Caribbean,South America,6014.5,2023,13.79,171,3783,11230
+Sweden,SWE,Europe,Europe,Northern Europe,Western Europe,56305.25,2023,156.42,15,428100,2037121
+Switzerland,CHE,Europe,Europe,Western Europe,Western Europe,99556.54,2023,161.88,13,275769,2260147
+Syrian Arab Republic,SYR,Asia,Asia,Western Asia,Near East,415.19,2021,2.8,227,22094,29397
+Tajikistan,TJK,Asia,Asia,Central Asia,Cis (Former Ussr),1160.81,2023,3.1,225,3971,29931
+Tanzania,TZA,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,1188.25,2023,13.26,176,60311,853955
+Thailand,THA,Asia,Asia,South-eastern Asia,Asia (Ex. Near East),7181.69,2023,67.75,66,3617678,13106360
+Timor-Leste,TLS,Oceania,Asia,South-eastern Asia,Asia (Ex. Near East),1620.43,2023,6.0,211,982,2525
+Togo,TGO,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,1115.2,2023,10.54,191,19037,46556
+Trinidad and Tobago,TTO,North America,Americas,Latin America and the Caribbean,Caribbean,20577.51,2023,66.43,71,13652,57514
+Tunisia,TUN,Africa,Africa,Northern Africa,Northern Africa,3977.7,2023,11.18,189,1632674,5589929
+Turkiye,TUR,Asia,Asia,Western Asia,Near East,12985.76,2023,32.89,125,389823,1185931
+Turkmenistan,TKM,Asia,Asia,Central Asia,Cis (Former Ussr),8131.96,2023,2.72,228,2148,10928
+Turks and Caicos Islands,TCA,North America,Americas,Latin America and the Caribbean,Caribbean,30348.81,2023,51.82,93,4098,17394
+Uganda,UGA,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,1012.67,2023,13.59,173,55209,790809
+Ukraine,UKR,Europe,Europe,Eastern Europe,Eastern Europe,4737.44,2023,49.39,99,218122,980095
+United Arab Emirates,ARE,Asia,Asia,Western Asia,Near East,48090.94,2023,99.26,43,193750,499474
+United Kingdom,GBR,Europe,Europe,Northern Europe,Western Europe,48741.1,2023,110.99,35,20497154,96345646
+United States,USA,North America,Americas,Northern America,Northern America,81248.77,2023,161.97,12,79587539,362192554
+Uruguay,URY,South America,Americas,Latin America and the Caribbean,South America,22797.81,2023,156.99,14,41462,66860
+Uzbekistan,UZB,Asia,Asia,Central Asia,Cis (Former Ussr),2549.32,2023,21.21,145,29327,486243
+Vanuatu,VUT,Oceania,Oceania,Melanesia,Oceania,3515.24,2023,7.67,204,171,852
+"Venezuela, RB",VEN,South America,Americas,Latin America and the Caribbean,South America,15943.61,2014,23.33,141,328330,1537375
+Viet Nam,VNM,Asia,Asia,South-eastern Asia,Asia (Ex. Near East),4282.09,2023,45.92,105,807490,2009921
+Virgin Islands (U.S.),VIR,North America,Americas,Latin America and the Caribbean,Caribbean,41976.01,2021,83.51,51,1555,20417
+West Bank and Gaza,PSE,Asia,Asia,Western Asia,Near East,3367.61,2023,25.2,138,35319,76506
+"Yemen, Rep.",YEM,Asia,Asia,Western Asia,Near East,633.89,2018,2.99,226,55717,130062
+Zambia,ZMB,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,1358.94,2023,8.99,198,10600,52849
+Zimbabwe,ZWE,Africa,Africa,Sub-Saharan Africa,Sub-Saharan Africa,1624.05,2023,16.77,158,7783,28977

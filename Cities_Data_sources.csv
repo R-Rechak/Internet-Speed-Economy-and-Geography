@@ -1,0 +1,793 @@
+city,field,value,source_or_note
+New York,altitude,10.0,Wikipedia NYC infobox (33 ft/10 m; older mirrors/New World Encyclopedia)
+New York,population,8584629.0,"US Census Bureau Vintage-2025 estimate, 1 Jul 2025 (via citypopulation.de & WP list)"
+New York,area,778.18,"Land area, Wikipedia NYC infobox (water excluded)"
+New York,distance_from_coast,3.1,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+New York,avg_income,88810.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+New York,bbox (lat_min..long_max),"40.4774,40.9176,-74.2591,-73.7004","matches OpenStreetMap Nominatim boundary (current OSM: (40.4766, 40.9176, -74.2588, -73.7002); diffs < 0.003 deg = later OSM edits)"
+Los Angeles,altitude,71.0,"Wikipedia Los Angeles infobox (City Hall elevation; city spans 0-1,547 m)"
+Los Angeles,population,3869089.0,US Census Bureau 2025 estimate (Wikipedia / WP list)
+Los Angeles,area,1214.9,"Land area, Wikipedia Los Angeles infobox"
+Los Angeles,distance_from_coast,7.0,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Los Angeles,avg_income,88810.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Los Angeles,bbox (lat_min..long_max),"33.7037,34.3373,-118.6682,-118.1553","approximately the OpenStreetMap Nominatim boundary rounded (OSM: (33.6595, 34.3373, -118.6682, -118.1553))"
+Chicago,altitude,182.02,Wikipedia Chicago infobox (mean elevation)
+Chicago,population,2731585.0,US Census Bureau 2025 estimate (citypopulation.de / WP list)
+Chicago,area,589.82,"Land area, Wikipedia Chicago infobox"
+Chicago,distance_from_coast,958.0,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Chicago,avg_income,88810.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Chicago,bbox (lat_min..long_max),"41.6445,42.023,-87.9401,-87.5237","matches OpenStreetMap Nominatim boundary (current OSM: (41.6445, 42.0231, -87.9401, -87.5241); diffs < 0.003 deg = later OSM edits)"
+Toronto,altitude,76.5,Wikipedia Toronto infobox
+Toronto,population,3271830.0,Statistics Canada 2025 estimate (via WP list)
+Toronto,area,631.1,"City area, Wikipedia Toronto infobox"
+Toronto,distance_from_coast,537.8,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Toronto,avg_income,56420.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Toronto,bbox (lat_min..long_max),"43.581,43.8555,-79.6393,-79.1169","approximately the OpenStreetMap Nominatim boundary rounded (OSM: (43.5796, 43.8554, -79.6393, -79.1132))"
+Mexico City,altitude,2216.0,Wikipedia 'List of cities by elevation' (notional city elevation)
+Mexico City,population,9209944.0,INEGI 2020 census (latest census; via WP list)
+Mexico City,area,1494.3,"INEGI area via Wikipedia 'List of Mexican states by population density' (infobox says 1,485)"
+Mexico City,distance_from_coast,255.5,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Mexico City,avg_income,13730.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Mexico City,bbox (lat_min..long_max),"19.048,19.5928,-99.364,-98.94","matches OpenStreetMap Nominatim boundary (current OSM: (19.0487, 19.5928, -99.3649, -98.9403); diffs < 0.003 deg = later OSM edits)"
+Sao Paulo,altitude,799.0,Wikipedia 'List of cities by elevation' (notional city elevation) (infobox says 760 m)
+Sao Paulo,population,11895578.0,IBGE 2024 municipal estimate
+Sao Paulo,area,1522.683,IBGE area 2025 (ibge.gov.br)
+Sao Paulo,distance_from_coast,40.4,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Sao Paulo,avg_income,10550.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Sao Paulo,bbox (lat_min..long_max),"-24.008,-23.356,-46.826,-46.365","matches OpenStreetMap Nominatim boundary (current OSM: (-24.0079, -23.3578, -46.8263, -46.3651); diffs < 0.003 deg = later OSM edits)"
+Buenos Aires,altitude,10.0,Wikipedia 'List of cities by elevation' (notional city elevation)
+Buenos Aires,population,3120612.0,INDEC 2022 census (via WP list)
+Buenos Aires,area,203.3,bamwor.com (secondary source; matches city govt ~203 km2)
+Buenos Aires,distance_from_coast,6.2,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Buenos Aires,avg_income,14650.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Buenos Aires,bbox (lat_min..long_max),"-34.705,-34.526,-58.531,-58.335","matches OpenStreetMap Nominatim boundary (current OSM: (-34.7058, -34.5266, -58.5315, -58.3351); diffs < 0.003 deg = later OSM edits)"
+London,altitude,14.0,Wikipedia 'List of cities by elevation' (notional city elevation)
+London,population,9089736.0,"ONS mid-2024 estimate, Greater London (citypopulation.de lists 9,122,909 for 2025)"
+London,area,1572.0,Greater London area (ONS via citypopulation.de/Wikipedia)
+London,distance_from_coast,32.4,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+London,avg_income,54550.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+London,bbox (lat_min..long_max),"51.2868,51.6919,-0.5103,0.334","matches OpenStreetMap Nominatim boundary (current OSM: (51.2868, 51.6919, -0.5104, 0.334); diffs < 0.003 deg = later OSM edits)"
+Paris,altitude,34.0,Wikipedia 'List of cities by elevation' (notional city elevation)
+Paris,population,2047602.0,"INSEE preliminary estimate 1 Jan 2026 (WP list/citypopulation.de); INSEE 2023 = 2,103,778"
+Paris,area,105.4,"INSEE area of Paris (dept 75 = commune), citypopulation.de"
+Paris,distance_from_coast,149.4,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Paris,avg_income,48630.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Paris,bbox (lat_min..long_max),"48.8156,48.9022,2.2241,2.4699","matches OpenStreetMap Nominatim boundary (current OSM: (48.8156, 48.9022, 2.2241, 2.4698); diffs < 0.003 deg = later OSM edits)"
+Berlin,altitude,34.0,Wikipedia 'List of cities by elevation' (notional city elevation)
+Berlin,population,3913644.0,Destatis/AfS 2024 (via WP list)
+Berlin,area,891.12,"Amt fuer Statistik Berlin-Brandenburg: 89,112 ha (31 Dec 2024)"
+Berlin,distance_from_coast,142.7,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Berlin,avg_income,60200.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Berlin,bbox (lat_min..long_max),"52.3382,52.6755,13.0884,13.7611","matches OpenStreetMap Nominatim boundary (current OSM: (52.3382, 52.6755, 13.0883, 13.7612); diffs < 0.003 deg = later OSM edits)"
+Madrid,altitude,667.0,Wikipedia 'List of cities by elevation' (notional city elevation)
+Madrid,population,3506730.0,INE 2025 (via WP list)
+Madrid,area,605.77,matches Wikipedia Madrid infobox (605.77)
+Madrid,distance_from_coast,308.1,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Madrid,avg_income,37120.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Madrid,bbox (lat_min..long_max),"40.312,40.643,-3.888,-3.517","matches OpenStreetMap Nominatim boundary (current OSM: (40.312, 40.6437, -3.889, -3.5183); diffs < 0.003 deg = later OSM edits)"
+Rome,altitude,14.0,Wikipedia 'List of cities by elevation' (notional city elevation)
+Rome,population,2745062.0,ISTAT 2026 (via WP list)
+Rome,area,1287.36,matches Wikipedia Rome infobox / ISTAT 2011 (1287.36)
+Rome,distance_from_coast,28.8,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Rome,avg_income,42080.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Rome,bbox (lat_min..long_max),"41.6556,42.141,12.2344,12.8558","OpenStreetMap Nominatim boundary (south, north, west, east) = (41.6556, 42.141, 12.2344, 12.8558); replaces the earlier hand-drawn box"
+Stockholm,altitude,15.0,Wikipedia 'List of cities by elevation' (notional city elevation) (Wikipedia infobox says 28 m)
+Stockholm,population,999239.0,"SCB, 31 Dec 2025 (citypopulation.de)"
+Stockholm,area,187.17,"Land area, Wikipedia Stockholm Municipality (SCB 2014 basis; total incl. water 214.63)"
+Stockholm,distance_from_coast,5.2,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Stockholm,avg_income,63010.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Stockholm,bbox (lat_min..long_max),"59.238,59.435,17.772,18.207","approximately the OpenStreetMap Nominatim boundary rounded (OSM: (59.2273, 59.4403, 17.7607, 18.2001))"
+Moscow,altitude,124.0,Wikipedia 'List of cities by elevation' (notional city elevation)
+Moscow,population,13274285.0,Rosstat 2025 (via WP list)
+Moscow,area,2510.0,Wikipedia admin-city table (Federal city)
+Moscow,distance_from_coast,627.5,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Moscow,avg_income,15960.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Moscow,bbox (lat_min..long_max),"55.1422,56.0212,36.8031,37.9674","OpenStreetMap Nominatim boundary (south, north, west, east) = (55.1422, 56.0212, 36.8031, 37.9674); replaces the earlier hand-drawn box"
+Istanbul,altitude,100.0,Wikidata Q406 = 100
+Istanbul,population,15701602.0,"TUIK 2024 address-based registry, whole province (via WP list)"
+Istanbul,area,5196.0,Wikipedia admin-city table (metropolitan municipality)
+Istanbul,distance_from_coast,0.0,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Istanbul,avg_income,16300.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Istanbul,bbox (lat_min..long_max),"40.7377,41.671,27.9708,29.9588","OpenStreetMap Nominatim boundary (south, north, west, east) = (40.7377, 41.671, 27.9708, 29.9588); replaces the earlier hand-drawn box"
+Cairo,altitude,22.0,Wikipedia 'List of cities by elevation' (notional city elevation)
+Cairo,population,9801536.0,CAPMAS 2023 (via WP list)
+Cairo,area,606.0,"Wikipedia Cairo infobox: 606 (city); other listed values are 2,744 (metro) and 528 (Wikidata)"
+Cairo,distance_from_coast,109.2,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Cairo,avg_income,3260.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Cairo,bbox (lat_min..long_max),"29.7483,30.3209,31.22,31.909","OpenStreetMap Nominatim boundary (south, north, west, east) = (29.7483, 30.3209, 31.22, 31.909); replaces the earlier hand-drawn box"
+Lagos,altitude,34.0,Wikidata Q8673 = 34
+Lagos,population,15946000.0,"Third-party 2023 estimate (macrotrends, via WP list); no census since 2006"
+Lagos,area,999.6,Wikipedia Lagos infobox: 999.6 (land); total area is 1171.28
+Lagos,distance_from_coast,16.8,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Lagos,avg_income,1360.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Lagos,bbox (lat_min..long_max),"6.3667,6.6968,2.706,4.3509","OpenStreetMap Nominatim boundary (south, north, west, east) = (6.3667, 6.6968, 2.706, 4.3509); replaces the earlier hand-drawn box"
+Nairobi,altitude,1728.0,Wikipedia 'List of cities by elevation' (notional city elevation)
+Nairobi,population,4750100.0,2023 county estimate (via WP list; 2019 census 4.40M)
+Nairobi,area,696.1,matches Wikipedia Nairobi infobox (696.1)
+Nairobi,distance_from_coast,401.7,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Nairobi,avg_income,2200.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Nairobi,bbox (lat_min..long_max),"-1.444,-1.164,36.65,37.1","approximately the OpenStreetMap Nominatim boundary rounded (OSM: (-1.4449, -1.1607, 36.6647, 37.1049))"
+Johannesburg,altitude,1753.0,Wikipedia 'List of cities by elevation' (notional city elevation)
+Johannesburg,population,4803262.0,Stats SA 2022 census (via WP list)
+Johannesburg,area,1642.6,"matches Wikipedia Johannesburg infobox, metro municipality (1642.6) - consistent with metro population used"
+Johannesburg,distance_from_coast,451.0,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Johannesburg,avg_income,6270.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Johannesburg,bbox (lat_min..long_max),"-26.3644,-26.0444,27.8856,28.2056","Wikipedia coordinates (-26.20444, 28.04556) +/-0.16 deg - OSM gives only a point for this city; replaces the earlier hand-drawn box"
+Casablanca,altitude,115.0,Wikidata Q7903 = 115 (Wikipedia infobox gives a range of 0 to 150)
+Casablanca,population,3218036.0,HCP 2024 census (via WP list)
+Casablanca,area,384.0,"matches Wikidata Q7903 (384, ref casainvest.ma); Wikipedia infobox urban area = 386"
+Casablanca,distance_from_coast,5.5,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Casablanca,avg_income,4360.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Casablanca,bbox (lat_min..long_max),"33.5,33.65,-7.75,-7.45","approximately the OpenStreetMap Nominatim boundary rounded (OSM: (33.4933, 33.6409, -7.7512, -7.4574))"
+Dubai,altitude,3.0,worldatlas.com / UK Met Office (Dubai Intl) point value; low confidence
+Dubai,population,3570099.0,"2023 (via WP list), emirate-level"
+Dubai,area,1491.0,"matches Wikipedia Dubai infobox, urban area (1491)"
+Dubai,distance_from_coast,12.6,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Dubai,avg_income,51550.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Dubai,bbox (lat_min..long_max),"24.6231,25.5251,54.7154,56.2053","OpenStreetMap Nominatim boundary (south, north, west, east) = (24.6231, 25.5251, 54.7154, 56.2053); replaces the earlier hand-drawn box"
+Mumbai,altitude,14.0,Wikipedia 'List of cities by elevation' (notional city elevation)
+Mumbai,population,13127825.0,2021 municipal estimate (via WP list)
+Mumbai,area,603.0,Wikipedia admin-city table (Municipal Corporation)
+Mumbai,distance_from_coast,3.8,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Mumbai,avg_income,2760.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Mumbai,bbox (lat_min..long_max),"18.9161,19.2361,72.7175,73.0375","Wikipedia coordinates (19.07611, 72.8775) +/-0.16 deg - OSM gives only a point for this city; replaces the earlier hand-drawn box"
+Delhi,altitude,210.0,Wikipedia 'List of cities by elevation' (notional city elevation) ('New Delhi' entry)
+Delhi,population,20591874.0,2021 estimate (via WP list)
+Delhi,area,1484.0,Wikipedia admin-city table
+Delhi,distance_from_coast,839.1,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Delhi,avg_income,2760.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Delhi,bbox (lat_min..long_max),"28.4,28.9,76.84,77.35","approximately the OpenStreetMap Nominatim boundary rounded (OSM: (28.4046, 28.8834, 76.8388, 77.3453))"
+Dhaka,altitude,3.0,Wikipedia 'List of cities by elevation' (notional city elevation)
+Dhaka,population,10278882.0,"2022 census, Dhaka North+South city corporations (via WP list)"
+Dhaka,area,306.0,matches Wikipedia Dhaka infobox (306)
+Dhaka,distance_from_coast,97.1,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Dhaka,avg_income,2840.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Dhaka,bbox (lat_min..long_max),"23.6039,23.9239,90.2289,90.5489","Wikipedia coordinates (23.76389, 90.38889) +/-0.16 deg - OSM gives only a point for this city; replaces the earlier hand-drawn box"
+Tokyo,altitude,17.0,Wikipedia 'List of cities by elevation' (notional city elevation)
+Tokyo,population,14246219.0,"2025 estimate, Tokyo Metropolis (via WP list)"
+Tokyo,area,2194.0,Wikipedia admin-city table (Metropolis incl. outlying islands)
+Tokyo,distance_from_coast,7.0,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Tokyo,avg_income,38340.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Tokyo,bbox (lat_min..long_max),"35.5297,35.8497,139.5322,139.8522","Wikipedia coordinates (35.68972, 139.69222) +/-0.16 deg - OSM boundary includes distant islands; replaces the earlier hand-drawn box"
+Seoul,altitude,33.0,Wikipedia 'List of cities by elevation' (notional city elevation)
+Seoul,population,9586195.0,2020 census (via WP list)
+Seoul,area,605.0,"matches Wikipedia Seoul infobox (605.21, rounded)"
+Seoul,distance_from_coast,20.1,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Seoul,avg_income,37880.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Seoul,bbox (lat_min..long_max),"37.4,37.7,126.75,127.2","approximately the OpenStreetMap Nominatim boundary rounded (OSM: (37.4285, 37.7015, 126.7644, 127.1838))"
+Singapore,altitude,0.0,Wikipedia 'List of cities by elevation' (notional city elevation)
+Singapore,population,6142180.0,Population in Brief 2025 (total pop incl. non-residents)
+Singapore,area,719.1,Wikidata Q334 = 719.1 (dated)
+Singapore,distance_from_coast,6.3,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Singapore,avg_income,81760.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Singapore,bbox (lat_min..long_max),"1.1266,1.4788,103.5656,104.1306","OpenStreetMap Nominatim boundary (south, north, west, east) = (1.1266, 1.4788, 103.5656, 104.1306); replaces the earlier hand-drawn box"
+Bangkok,altitude,1.0,Wikipedia 'List of cities by elevation' (notional city elevation)
+Bangkok,population,8833400.0,2019 estimate (via WP list)
+Bangkok,area,1568.7,matches Wikipedia Bangkok infobox (1568.737)
+Bangkok,distance_from_coast,22.3,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Bangkok,avg_income,7690.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Bangkok,bbox (lat_min..long_max),"13.2191,13.9552,100.3279,100.9386","OpenStreetMap Nominatim boundary (south, north, west, east) = (13.2191, 13.9552, 100.3279, 100.9386); replaces the earlier hand-drawn box"
+Jakarta,altitude,3.0,Wikipedia 'List of cities by elevation' (notional city elevation)
+Jakarta,population,10562088.0,2020 census (via WP list)
+Jakarta,area,664.0,matches Wikipedia Jakarta infobox (664)
+Jakarta,distance_from_coast,6.6,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Jakarta,avg_income,5120.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Jakarta,bbox (lat_min..long_max),"-6.335,-6.015,106.6686,106.9886","Wikipedia coordinates (-6.175, 106.82861) +/-0.16 deg - OSM boundary includes the Thousand Islands; replaces the earlier hand-drawn box"
+Sydney,altitude,6.0,"Wikidata Q3130, preferred value = 6 (the other listed value is 58)"
+Sydney,population,5219674.0,"ABS ERP 30 Jun 2025, Sydney Significant Urban Area (citypopulation.de)"
+Sydney,area,4197.0,"ABS Significant Urban Area, citypopulation.de"
+Sydney,distance_from_coast,4.0,"Computed: km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Sydney,avg_income,64120.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Sydney,bbox (lat_min..long_max),"-34.3374,-33.3642,150.2608,151.3432","OpenStreetMap Nominatim boundary (south, north, west, east) = (-34.3374, -33.3642, 150.2608, 151.3432); replaces the earlier hand-drawn box"
+Montreal,bbox (lat_min..long_max),"45.4101,45.7048,-73.9742,-73.4743","OpenStreetMap Nominatim search 'Montreal, Canada' (r1634158); OSM boundary (Agglomeration de Montreal)"
+Montreal,altitude,31,Wikidata Q340 (P2044 elevation)
+Montreal,population,1762949,Statistics Canada 2021 census (Wikipedia infobox)
+Montreal,area,364.74,"Land area, Wikipedia Montreal infobox"
+Montreal,distance_from_coast,241.1,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Montreal,avg_income,56420,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Guadalajara,bbox (lat_min..long_max),"20.6037,20.7527,-103.4071,-103.2637","OpenStreetMap Nominatim search 'Guadalajara, Mexico' (r5605820); OSM boundary (municipality)"
+Guadalajara,altitude,1566,Wikipedia 'List of cities by elevation' (notional city elevation)
+Guadalajara,population,1385629,INEGI 2020 census (Wikipedia infobox)
+Guadalajara,area,151,Wikipedia Guadalajara infobox
+Guadalajara,distance_from_coast,198.0,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Guadalajara,avg_income,13730,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Bogota,bbox (lat_min..long_max),"4.4656,4.8333,-74.2235,-74.0101","OpenStreetMap Nominatim search 'Bogota, Colombia' (r7426387); OSM boundary"
+Bogota,altitude,2619,Wikipedia 'List of cities by elevation' (notional city elevation)
+Bogota,population,8034649,"DANE, 2022 (Wikipedia infobox)"
+Bogota,area,1587,Wikipedia Bogota infobox (Capital District incl. rural Sumapaz)
+Bogota,distance_from_coast,333.8,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Bogota,avg_income,7900,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Lima,bbox (lat_min..long_max),"-12.206,-11.886,-77.1906,-76.8706","OpenStreetMap Nominatim search 'Lima, Peru' (n4289361265); OSM Nominatim place node (point +/-0.16 deg box, not a boundary)"
+Lima,altitude,107,Wikipedia 'List of cities by elevation' (notional city elevation)
+Lima,population,9600000,gob.pe 2025 figure (Wikipedia infobox; rounded)
+Lima,area,2672.3,Wikipedia Lima infobox (Lima Province)
+Lima,distance_from_coast,9.6,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Lima,avg_income,8430,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Quito,bbox (lat_min..long_max),"-0.3802,-0.0602,-78.6723,-78.3523","OpenStreetMap Nominatim search 'Quito, Ecuador' (n58950371); OSM Nominatim place node (point +/-0.16 deg box, not a boundary)"
+Quito,altitude,2850,Wikipedia 'List of cities by elevation' (notional city elevation)
+Quito,population,1763275,INEC 2022 census (Wikipedia infobox)
+Quito,area,197.5,Wikipedia Quito infobox (urban parishes)
+Quito,distance_from_coast,163.2,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Quito,avg_income,6890,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+La Paz,bbox (lat_min..long_max),"-16.5923,-15.7586,-68.2458,-67.6237","OpenStreetMap Nominatim search 'La Paz, Bolivia' (r4499870); OSM boundary (municipality)"
+La Paz,altitude,3812,"Wikipedia 'List of cities by elevation' (notional city elevation) (infobox says 3,650 m)"
+La Paz,population,755732,INE 2024 census (Wikipedia infobox)
+La Paz,area,472,Wikipedia La Paz infobox
+La Paz,distance_from_coast,355.0,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+La Paz,avg_income,4420,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Caracas,bbox (lat_min..long_max),"10.3404,10.5677,-67.1632,-66.6922","OpenStreetMap Nominatim search 'Caracas, Venezuela' (r11219583); OSM boundary"
+Caracas,altitude,900,Wikipedia 'List of cities by elevation' (notional city elevation)
+Caracas,population,3242000,"2022, Distrito Metropolitano (Wikipedia infobox)"
+Caracas,area,433,Wikipedia Caracas infobox
+Caracas,distance_from_coast,16.8,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Caracas,avg_income,3860,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Rio de Janeiro,bbox (lat_min..long_max),"-23.0827,-22.7461,-43.7963,-43.0991","OpenStreetMap Nominatim search 'Rio de Janeiro, Brazil' (r22076541); OSM boundary (municipality)"
+Rio de Janeiro,altitude,2,Wikipedia Rio de Janeiro infobox (elevation_m)
+Rio de Janeiro,population,6730729,IBGE 2025 estimate (Wikipedia infobox / Wikidata)
+Rio de Janeiro,area,1221,Wikipedia Rio de Janeiro infobox
+Rio de Janeiro,distance_from_coast,12.0,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Rio de Janeiro,avg_income,10550,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Montevideo,bbox (lat_min..long_max),"-34.9381,-34.7019,-56.4314,-56.0172","OpenStreetMap Nominatim search 'Montevideo, Uruguay' (r2929054); OSM boundary (department)"
+Montevideo,altitude,43,Wikipedia 'List of cities by elevation' (notional city elevation)
+Montevideo,population,1302954,"INE 2023 census, Montevideo Department (Wikipedia)"
+Montevideo,area,530,Wikipedia 'Montevideo Department' infobox
+Montevideo,distance_from_coast,7.5,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Montevideo,avg_income,24020,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Panama City,bbox (lat_min..long_max),"8.8114,9.1314,-79.6942,-79.3742","OpenStreetMap Nominatim search 'Panama City, Panama' (n1242998122); OSM Nominatim place node (point +/-0.16 deg box, not a boundary)"
+Panama City,altitude,0,Wikipedia 'List of cities by elevation' (notional city elevation)
+Panama City,population,1086990,INEC 2023 census (Wikipedia infobox)
+Panama City,area,86.6,Wikipedia Panama City infobox
+Panama City,distance_from_coast,1.8,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Panama City,avg_income,19140,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Guatemala City,bbox (lat_min..long_max),"14.5364,14.7138,-90.5871,-90.3854","OpenStreetMap Nominatim search 'Guatemala City, Guatemala' (r67992); OSM boundary (municipality)"
+Guatemala City,altitude,1529,Wikipedia 'List of cities by elevation' (notional city elevation)
+Guatemala City,population,1221739,INE 2023 projection (citypopulation.de via Wikipedia infobox)
+Guatemala City,area,228.7,Wikipedia Guatemala City infobox
+Guatemala City,distance_from_coast,79.8,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Guatemala City,avg_income,6360,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Amsterdam,bbox (lat_min..long_max),"52.2782,52.4311,4.7288,5.0792","OpenStreetMap Nominatim search 'Amsterdam, Netherlands' (r271110); OSM boundary (municipality)"
+Amsterdam,altitude,-2,Wikipedia 'List of cities by elevation' (notional city elevation)
+Amsterdam,population,946447,"CBS, May 2026 (Wikipedia infobox)"
+Amsterdam,area,165.76,"Land area, Wikipedia Amsterdam infobox (total incl. water 219.32)"
+Amsterdam,distance_from_coast,4.3,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Amsterdam,avg_income,68530,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Brussels,bbox (lat_min..long_max),"50.7963,50.9139,4.3138,4.4371","OpenStreetMap Nominatim search 'Brussels, Belgium' (r58274); OSM boundary"
+Brussels,altitude,13,Wikipedia 'List of cities by elevation' (notional city elevation)
+Brussels,population,195546,"IBZ national register, 1 Jan 2024 - City of Brussels municipality (Wikidata)"
+Brussels,area,33.08,Statbel 2019 (Wikidata Q239)
+Brussels,distance_from_coast,56.3,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Brussels,avg_income,59500,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Vienna,bbox (lat_min..long_max),"48.1179,48.3227,16.1818,16.5775","OpenStreetMap Nominatim search 'Vienna, Austria' (r109166); OSM boundary"
+Vienna,altitude,170,Wikipedia 'List of cities by elevation' (notional city elevation)
+Vienna,population,2028499,Statistik Austria 2025 (Wikipedia infobox)
+Vienna,area,395.25,"Land area, Wikipedia Vienna infobox (total 414.78)"
+Vienna,distance_from_coast,344.2,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Vienna,avg_income,60360,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Zurich,bbox (lat_min..long_max),"47.3202,47.4347,8.448,8.6255","OpenStreetMap Nominatim search 'Zurich, Switzerland' (r1682248); OSM boundary (city)"
+Zurich,altitude,408,"Wikidata Q72 (P2044 elevation) (List gives 871 m = Uetliberg summit, rejected)"
+Zurich,population,440935,"BFS, 31 Dec 2025 (Wikipedia infobox / Wikidata)"
+Zurich,area,87.88,Statistical office canton Zurich 2008 (Wikidata Q72)
+Zurich,distance_from_coast,329.2,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Zurich,avg_income,110330,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Warsaw,bbox (lat_min..long_max),"52.0978,52.3682,20.8517,21.2712","OpenStreetMap Nominatim search 'Warsaw, Poland' (r336075); OSM boundary"
+Warsaw,altitude,93,Wikipedia 'List of cities by elevation' (notional city elevation)
+Warsaw,population,1866729,"GUS, 31 Dec 2025 (Wikipedia infobox)"
+Warsaw,area,517.24,Wikipedia Warsaw infobox
+Warsaw,distance_from_coast,248.6,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Warsaw,avg_income,25520,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Prague,bbox (lat_min..long_max),"49.9419,50.1774,14.2244,14.7068","OpenStreetMap Nominatim search 'Prague, Czechia' (r435514); OSM boundary"
+Prague,altitude,244,Wikipedia 'List of cities by elevation' (notional city elevation)
+Prague,population,1407084,"CZSO, 1 Jan 2026 (Wikipedia infobox)"
+Prague,area,496.21,Wikipedia Prague infobox
+Prague,distance_from_coast,393.3,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Prague,avg_income,32960,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Budapest,bbox (lat_min..long_max),"47.3497,47.6131,18.9251,19.3349","OpenStreetMap Nominatim search 'Budapest, Hungary' (r37244); OSM boundary"
+Budapest,altitude,102,Wikipedia 'List of cities by elevation' (notional city elevation)
+Budapest,population,1675777,"KSH Gazetteer, 1 Jan 2026 (Wikipedia infobox / Wikidata)"
+Budapest,area,525.1,Wikipedia Budapest infobox
+Budapest,distance_from_coast,422.7,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Budapest,avg_income,23850,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Lisbon,bbox (lat_min..long_max),"38.6914,38.7968,-9.2298,-9.0863","OpenStreetMap Nominatim search 'Lisbon, Portugal' (r5400890); OSM boundary (municipality)"
+Lisbon,altitude,15,Wikipedia 'List of cities by elevation' (notional city elevation)
+Lisbon,population,658236,"INE 2025 estimate (Wikipedia infobox; 2021 census = 545,796)"
+Lisbon,area,100.05,INE (Wikipedia infobox)
+Lisbon,distance_from_coast,5.3,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Lisbon,avg_income,29930,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Athens,bbox (lat_min..long_max),"37.8156,38.1356,23.5748,23.8948","OpenStreetMap Nominatim search 'Athens, Greece' (n441183); OSM Nominatim place node (point +/-0.16 deg box, not a boundary)"
+Athens,altitude,153,Wikipedia 'List of cities by elevation' (notional city elevation)
+Athens,population,643452,"ELSTAT 2021 census, municipality (Wikipedia infobox)"
+Athens,area,38.964,Wikipedia Athens infobox (municipality)
+Athens,distance_from_coast,5.3,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Athens,avg_income,25360,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Oslo,bbox (lat_min..long_max),"59.8093,60.1351,10.4892,10.9514","OpenStreetMap Nominatim search 'Oslo, Norway' (r406091); OSM boundary"
+Oslo,altitude,12,Wikipedia 'List of cities by elevation' (notional city elevation)
+Oslo,population,724290,"SSB, 1 Jan 2025 (Wikipedia infobox)"
+Oslo,area,454.2,"Land area, Wikipedia Oslo infobox (total 480)"
+Oslo,distance_from_coast,6.7,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Oslo,avg_income,97310,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Helsinki,bbox (lat_min..long_max),"59.9225,60.2978,24.7828,25.2545","OpenStreetMap Nominatim search 'Helsinki, Finland' (r34914); OSM boundary"
+Helsinki,altitude,25,Wikipedia 'List of cities by elevation' (notional city elevation)
+Helsinki,population,694392,"Statistics Finland, 31 Dec 2025 (Wikidata Q1757)"
+Helsinki,area,214.42,"Land area, Statistics Finland 2023 (Wikidata Q1757)"
+Helsinki,distance_from_coast,0.3,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Helsinki,avg_income,55250,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Copenhagen,bbox (lat_min..long_max),"55.5267,55.8467,12.4101,12.7301","OpenStreetMap Nominatim search 'Copenhagen, Denmark' (n13707878); OSM Nominatim place node (point +/-0.16 deg box, not a boundary)"
+Copenhagen,altitude,10,Wikipedia 'List of cities by elevation' (notional city elevation)
+Copenhagen,population,671714,"Statistics Denmark, 1 Jan 2026 (Wikipedia infobox)"
+Copenhagen,area,90.01,Wikipedia Copenhagen infobox (municipality)
+Copenhagen,distance_from_coast,1.4,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Copenhagen,avg_income,77190,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Dublin,bbox (lat_min..long_max),"53.2987,53.4105,-6.387,-6.1149","OpenStreetMap Nominatim search 'Dublin, Ireland' (r1109531); OSM boundary (city)"
+Dublin,altitude,8,Wikipedia 'List of cities by elevation' (notional city elevation)
+Dublin,population,592713,CSO 2022 census (Wikipedia infobox)
+Dublin,area,117.8,Wikipedia Dublin infobox
+Dublin,distance_from_coast,2.7,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Dublin,avg_income,87360,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Kyiv,bbox (lat_min..long_max),"50.2132,50.5908,30.2361,30.8264","OpenStreetMap Nominatim search 'Kyiv, Ukraine' (r421866); OSM boundary"
+Kyiv,altitude,168,Wikipedia 'List of cities by elevation' (notional city elevation)
+Kyiv,population,2952301,"Ukrstat present population, 1 Jan 2022 (Wikidata Q1899); pre-war figure"
+Kyiv,area,839,Wikipedia Kyiv infobox
+Kyiv,distance_from_coast,407.7,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Kyiv,avg_income,5510,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Bucharest,bbox (lat_min..long_max),"44.3342,44.5414,25.9667,26.2256","OpenStreetMap Nominatim search 'Bucharest, Romania' (r377733); OSM boundary"
+Bucharest,altitude,70,Wikipedia 'List of cities by elevation' (notional city elevation)
+Bucharest,population,1716961,INS 2021 census (Wikidata Q19660)
+Bucharest,area,239,Wikipedia Bucharest infobox
+Bucharest,distance_from_coast,199.3,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Bucharest,avg_income,20190,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Barcelona,bbox (lat_min..long_max),"41.317,41.4679,2.0525,2.2284","OpenStreetMap Nominatim search 'Barcelona, Spain' (r347950); OSM boundary (municipality)"
+Barcelona,altitude,12,Wikipedia Barcelona infobox (elevation_m)
+Barcelona,population,1713247,INE 2025 (Wikipedia infobox)
+Barcelona,area,100.68,Wikipedia Barcelona infobox
+Barcelona,distance_from_coast,4.6,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Barcelona,avg_income,37120,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Hamburg,bbox (lat_min..long_max),"53.39,53.71,9.84,10.16","Wikidata coordinates (53.55, 10.0) +/-0.16 deg - OSM relation r62782 includes Neuwerk island 100 km west, which shifts the centroid"
+Hamburg,altitude,6,Wikidata Q1055 (P2044 elevation)
+Hamburg,population,1869473,"Destatis municipality register, 31 Dec 2025 (Wikidata Q1055)"
+Hamburg,area,755.09,Wikipedia Hamburg infobox
+Hamburg,distance_from_coast,11.3,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Hamburg,avg_income,60200,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Milan,bbox (lat_min..long_max),"45.3867,45.5358,9.0409,9.2781","OpenStreetMap Nominatim search 'Milan, Italy' (r44915); OSM boundary (comune)"
+Milan,altitude,122,Wikipedia 'List of cities by elevation' (notional city elevation)
+Milan,population,1362863,ISTAT 2026 (Wikipedia infobox)
+Milan,area,181.67,ISTAT 2011 (Wikipedia infobox / Wikidata)
+Milan,distance_from_coast,119.0,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Milan,avg_income,42080,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Algiers,bbox (lat_min..long_max),"36.5795,36.8209,2.7995,3.3827","OpenStreetMap Nominatim search 'Algiers, Algeria' (r157062); OSM boundary (Algiers wilaya)"
+Algiers,altitude,0,Wikipedia 'List of cities by elevation' (notional city elevation)
+Algiers,population,4325000,"2025 estimate, wilaya/metro (Wikipedia infobox)"
+Algiers,area,1190,"Metro area, Wikipedia Algiers infobox"
+Algiers,distance_from_coast,5.1,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Algiers,avg_income,5850,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Tunis,bbox (lat_min..long_max),"36.6925,36.943,10.0038,10.3548","OpenStreetMap Nominatim search 'Tunis, Tunisia' (r1435835); OSM boundary (Tunis governorate)"
+Tunis,altitude,0,Wikipedia 'List of cities by elevation' (notional city elevation)
+Tunis,population,693210,"INS, 1 Jan 2024 (citypopulation.de via Wikipedia infobox)"
+Tunis,area,212,Wikipedia Tunis infobox
+Tunis,distance_from_coast,10.5,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Tunis,avg_income,4300,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Accra,bbox (lat_min..long_max),"5.5169,5.6674,-0.2843,-0.0549","OpenStreetMap Nominatim search 'Accra, Ghana' (r12803764); OSM boundary"
+Accra,altitude,98,Wikipedia 'List of cities by elevation' (notional city elevation)
+Accra,population,1782150,"GSS 2021 census, urban Accra (Wikipedia infobox / Wikidata)"
+Accra,area,199.4,"Urban area, Wikipedia Accra infobox"
+Accra,distance_from_coast,4.6,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Accra,avg_income,2630,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Addis Ababa,bbox (lat_min..long_max),"8.8331,9.0986,38.6399,38.9081","OpenStreetMap Nominatim search 'Addis Ababa, Ethiopia' (r1707699); OSM boundary"
+Addis Ababa,altitude,2362,Wikipedia 'List of cities by elevation' (notional city elevation)
+Addis Ababa,population,6287000,2025 estimate (Wikipedia infobox; no census since 2007)
+Addis Ababa,area,527,"Land area, Wikipedia Addis Ababa infobox"
+Addis Ababa,distance_from_coast,499.5,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Addis Ababa,avg_income,1110,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Dakar,bbox (lat_min..long_max),"14.6465,14.7966,-17.549,-17.3966","OpenStreetMap Nominatim search 'Dakar, Senegal' (r12982139); OSM boundary"
+Dakar,altitude,37,Wikipedia 'List of cities by elevation' (notional city elevation)
+Dakar,population,1278469,ANSD 2023 census (Wikipedia infobox)
+Dakar,area,79.83,Wikipedia Dakar infobox
+Dakar,distance_from_coast,2.5,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Dakar,avg_income,1780,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Kinshasa,bbox (lat_min..long_max),"-5.0325,-3.9276,15.1271,16.5341","OpenStreetMap Nominatim search 'Kinshasa, DR Congo' (r5646651); OSM boundary (province)"
+Kinshasa,altitude,240,Wikipedia 'List of cities by elevation' (notional city elevation)
+Kinshasa,population,14565700,2020 estimate (citypopulation.de via Wikidata Q3838)
+Kinshasa,area,9965,Wikipedia Kinshasa infobox (whole province)
+Kinshasa,distance_from_coast,354.9,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Kinshasa,avg_income,720,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Luanda,bbox (lat_min..long_max),"-8.9208,-8.7592,13.1732,13.3109","OpenStreetMap Nominatim search 'Luanda, Angola' (w693999814); OSM city outline (pop/area are province-level)"
+Luanda,altitude,6,Wikipedia 'List of cities by elevation' (notional city elevation)
+Luanda,population,8816297,"INE 2024, Luanda Province (citypopulation.de via Wikipedia infobox)"
+Luanda,area,1645,Wikipedia Luanda infobox
+Luanda,distance_from_coast,3.5,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Luanda,avg_income,2860,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Dar es Salaam,bbox (lat_min..long_max),"-7.1868,-6.5662,39.007,39.928","OpenStreetMap Nominatim search 'Dar es Salaam, Tanzania' (r7202037); OSM boundary (region)"
+Dar es Salaam,altitude,12,Wikidata Q1960 (P2044 elevation)
+Dar es Salaam,population,7776000,"2023 estimate, CIA World Factbook (Wikipedia infobox)"
+Dar es Salaam,area,1599,Wikipedia Dar es Salaam infobox
+Dar es Salaam,distance_from_coast,1.4,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Dar es Salaam,avg_income,1270,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Kampala,bbox (lat_min..long_max),"0.2143,0.4058,32.5099,32.6687","OpenStreetMap Nominatim search 'Kampala, Uganda' (r10546821); OSM boundary"
+Kampala,altitude,1202,Wikipedia 'List of cities by elevation' (notional city elevation)
+Kampala,population,1797722,UBOS 2024 census (Wikipedia infobox)
+Kampala,area,189,Wikipedia Kampala infobox
+Kampala,distance_from_coast,909.8,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Kampala,avg_income,1120,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Cape Town,bbox (lat_min..long_max),"-34.0888,-33.7688,18.2572,18.5772","OpenStreetMap Nominatim search 'Cape Town, South Africa' (n32675806); OSM Nominatim place node (point +/-0.16 deg box, not a boundary)"
+Cape Town,altitude,5,Wikidata Q5465 (P2044 elevation) (low confidence; source on Wikidata is Google Maps)
+Cape Town,population,4772846,"Stats SA 2022 census, City of Cape Town (Wikipedia infobox)"
+Cape Town,area,2461,Wikipedia Cape Town infobox (metro municipality)
+Cape Town,distance_from_coast,3.3,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Cape Town,avg_income,6270,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Riyadh,bbox (lat_min..long_max),"24.4789,24.7989,46.556,46.876","OpenStreetMap Nominatim search 'Riyadh, Saudi Arabia' (n315358390); OSM Nominatim place node (point +/-0.16 deg box, not a boundary)"
+Riyadh,altitude,624,Wikipedia 'List of cities by elevation' (notional city elevation)
+Riyadh,population,7009100,GASTAT 2022 census (Wikipedia infobox)
+Riyadh,area,1973,Wikipedia Riyadh infobox
+Riyadh,distance_from_coast,363.7,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Riyadh,avg_income,36070,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Tel Aviv,bbox (lat_min..long_max),"32.0293,32.147,34.7391,34.8523","OpenStreetMap Nominatim search 'Tel Aviv, Israel' (r1382494); OSM boundary"
+Tel Aviv,altitude,5,Wikipedia Tel Aviv infobox (elevation_m)
+Tel Aviv,population,467875,CBS 2021 (Wikidata Q33935)
+Tel Aviv,area,52,Wikipedia Tel Aviv infobox
+Tel Aviv,distance_from_coast,2.5,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Tel Aviv,avg_income,56180,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Amman,bbox (lat_min..long_max),"31.7916,32.1116,35.764,36.084","OpenStreetMap Nominatim search 'Amman, Jordan' (n1643504896); OSM Nominatim place node (point +/-0.16 deg box, not a boundary)"
+Amman,altitude,776,"Wikidata Q3805 (P2044 elevation) (List row for Amman has wrong coordinates; its 1,094 m not used)"
+Amman,population,4920100,DoS 2024 (Wikipedia infobox)
+Amman,area,1680,Wikipedia Amman infobox
+Amman,distance_from_coast,108.4,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Amman,avg_income,5260,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Doha,bbox (lat_min..long_max),"25.1256,25.4456,51.3664,51.6864","OpenStreetMap Nominatim search 'Doha, Qatar' (n1676664890); OSM Nominatim place node (point +/-0.16 deg box, not a boundary) - municipality relation extends into the sea"
+Doha,altitude,13,Wikipedia 'List of cities by elevation' (notional city elevation)
+Doha,population,1186023,PSA 2020 census (Wikipedia infobox)
+Doha,area,132,Wikipedia Doha infobox
+Doha,distance_from_coast,1.6,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Doha,avg_income,74330,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Karachi,bbox (lat_min..long_max),"24.4274,25.6768,66.2862,67.5828","OpenStreetMap Nominatim search 'Karachi, Pakistan' (r6080948); OSM boundary (Karachi Division)"
+Karachi,altitude,10,Wikipedia Karachi infobox (elevation_m)
+Karachi,population,18868021,PBS 2023 census (Wikipedia infobox)
+Karachi,area,3527,Wikipedia Karachi infobox
+Karachi,distance_from_coast,22.0,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Karachi,avg_income,1500,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Lahore,bbox (lat_min..long_max),"31.4057,31.7257,74.1542,74.4742","OpenStreetMap Nominatim search 'Lahore, Pakistan' (n1886594378); OSM Nominatim place node (point +/-0.16 deg box, not a boundary)"
+Lahore,altitude,217,Wikidata Q11739 (P2044 elevation)
+Lahore,population,13004135,PBS 2023 census (Wikipedia infobox)
+Lahore,area,1772,Wikipedia Lahore infobox
+Lahore,distance_from_coast,1014.7,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Lahore,avg_income,1500,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Kathmandu,bbox (lat_min..long_max),"27.6679,27.75,85.2771,85.3731","OpenStreetMap Nominatim search 'Kathmandu, Nepal' (r12394677); OSM boundary (metropolitan city)"
+Kathmandu,altitude,1298,Wikipedia 'List of cities by elevation' (notional city elevation)
+Kathmandu,population,856767,CBS 2021 census (Wikipedia infobox)
+Kathmandu,area,49.45,Wikipedia Kathmandu infobox
+Kathmandu,distance_from_coast,669.7,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Kathmandu,avg_income,1570,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Colombo,bbox (lat_min..long_max),"6.8624,6.9814,79.8205,79.89","OpenStreetMap Nominatim search 'Colombo, Sri Lanka' (r16132); OSM boundary"
+Colombo,altitude,4,Wikipedia 'List of cities by elevation' (notional city elevation)
+Colombo,population,752993,DCS 2011 census - latest census (Wikipedia infobox)
+Colombo,area,37.31,Wikipedia Colombo infobox
+Colombo,distance_from_coast,1.5,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Colombo,avg_income,4670,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Shanghai,bbox (lat_min..long_max),"31.0723,31.3923,121.3091,121.6291","OpenStreetMap Nominatim search 'Shanghai, China' (n778910398); OSM Nominatim place node (point +/-0.16 deg box, not a boundary) - municipality relation extends far into the sea"
+Shanghai,altitude,4,Wikipedia 'List of cities by elevation' (notional city elevation)
+Shanghai,population,24874500,Shanghai Statistics Bureau 2023 (Wikipedia infobox)
+Shanghai,area,6341,Wikipedia Shanghai infobox (municipality)
+Shanghai,distance_from_coast,17.7,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Shanghai,avg_income,14230,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Beijing,bbox (lat_min..long_max),"39.1707,41.0592,115.4168,117.7371","OpenStreetMap Nominatim search 'Beijing, China' (r912940); OSM boundary (municipality)"
+Beijing,altitude,63,Wikipedia 'List of cities by elevation' (notional city elevation) (infobox says 43.5 m)
+Beijing,population,21893095,NBS 2020 census (Wikipedia infobox)
+Beijing,area,16410.54,Wikipedia Beijing infobox (municipality)
+Beijing,distance_from_coast,150.1,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Beijing,avg_income,14230,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Hong Kong,bbox (lat_min..long_max),"22.1367,22.5683,113.8171,114.5024","OpenStreetMap Nominatim search 'Hong Kong, Hong Kong' (r913110); OSM boundary (SAR)"
+Hong Kong,altitude,7,Wikidata Q8646 (P2044 elevation)
+Hong Kong,population,7413070,C&SD 2021 census (Wikidata Q8646)
+Hong Kong,area,1105.69,"Land area, Lands Department 2016 (Wikidata Q8646)"
+Hong Kong,distance_from_coast,3.6,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Hong Kong,avg_income,62500,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita' (Hong Kong SAR figure)"
+Taipei,bbox (lat_min..long_max),"24.9605,25.2103,121.4571,121.6659","OpenStreetMap Nominatim search 'Taipei, Taiwan' (r1293250); OSM boundary"
+Taipei,altitude,5,Wikipedia 'List of cities by elevation' (notional city elevation)
+Taipei,population,2429429,"Ministry of Interior RIS, Apr 2026 (Wikidata Q1867)"
+Taipei,area,271.8,Wikidata Q1867
+Taipei,distance_from_coast,17.0,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Taipei,avg_income,39730,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita' - CAUTION: World Bank does not publish Taiwan; the page gives 39,730 (2025) without naming a source"
+Manila,bbox (lat_min..long_max),"14.5551,14.6395,120.7917,121.0262","OpenStreetMap Nominatim search 'Manila, Philippines' (r103703); OSM boundary"
+Manila,altitude,7,Wikipedia 'List of cities by elevation' (notional city elevation)
+Manila,population,1902590,PSA 2024 census (Wikidata Q1461)
+Manila,area,42.34,Wikipedia Manila infobox
+Manila,distance_from_coast,0.4,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Manila,avg_income,4850,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Hanoi,bbox (lat_min..long_max),"20.5645,21.3854,105.289,106.02","OpenStreetMap Nominatim search 'Hanoi, Vietnam' (r1903516); OSM boundary (municipality)"
+Hanoi,altitude,25,Wikipedia 'List of cities by elevation' (notional city elevation)
+Hanoi,population,8855946,GSO 2025 (Wikipedia infobox)
+Hanoi,area,3359.84,Wikipedia Hanoi infobox
+Hanoi,distance_from_coast,103.1,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Hanoi,avg_income,4970,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Ho Chi Minh City,bbox (lat_min..long_max),"10.6631,10.9831,106.4697,106.7897","Wikipedia city coordinates (10.8231, 106.6297) +/-0.16 deg - OSM relation r1973756 now includes Con Dao islands, centroid falls in the sea"
+Ho Chi Minh City,altitude,19,Wikipedia 'List of cities by elevation' (notional city elevation)
+Ho Chi Minh City,population,14002598,"2025, after July-2025 provincial merger (Wikipedia infobox)"
+Ho Chi Minh City,area,6781,Wikipedia HCMC infobox (merged city)
+Ho Chi Minh City,distance_from_coast,42.6,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Ho Chi Minh City,avg_income,4970,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Kuala Lumpur,bbox (lat_min..long_max),"3.0334,3.2446,101.6151,101.7585","OpenStreetMap Nominatim search 'Kuala Lumpur, Malaysia' (r2939672); OSM boundary (federal territory)"
+Kuala Lumpur,altitude,60,Wikipedia 'List of cities by elevation' (notional city elevation)
+Kuala Lumpur,population,2075600,DOSM Q1 2024 (Wikipedia infobox)
+Kuala Lumpur,area,243,Wikipedia Kuala Lumpur infobox
+Kuala Lumpur,distance_from_coast,37.2,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Kuala Lumpur,avg_income,12380,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Almaty,bbox (lat_min..long_max),"43.0328,43.4038,76.742,77.1667","OpenStreetMap Nominatim search 'Almaty, Kazakhstan' (r2465058); OSM boundary"
+Almaty,altitude,893,Wikidata Q35493 (P2044 elevation)
+Almaty,population,2228675,"Bureau of National Statistics, 1 Jan 2024 (Wikidata Q35493)"
+Almaty,area,752,Wikipedia Almaty infobox
+Almaty,distance_from_coast,2182.1,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Almaty,avg_income,13740,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Ulaanbaatar,bbox (lat_min..long_max),"47.302,48.2719,106.3626,108.5008","OpenStreetMap Nominatim search 'Ulaanbaatar, Mongolia' (r270090); OSM boundary (capital city territory)"
+Ulaanbaatar,altitude,1350,Wikipedia Ulaanbaatar infobox (elevation_m)
+Ulaanbaatar,population,1796045,NSO 2025 (Wikipedia infobox)
+Ulaanbaatar,area,4704,Wikipedia Ulaanbaatar infobox
+Ulaanbaatar,distance_from_coast,1271.2,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Ulaanbaatar,avg_income,6210,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Melbourne,bbox (lat_min..long_max),"-38.4994,-37.3697,144.4441,146.1925","OpenStreetMap Nominatim search 'Melbourne, Australia' (r4246124); OSM boundary (Greater Melbourne)"
+Melbourne,altitude,31,Wikidata Q3141 (P2044 elevation)
+Melbourne,population,5350705,"ABS ERP 30 Jun 2024, Greater Melbourne (Wikidata Q3141)"
+Melbourne,area,9993,Greater Melbourne (Wikidata Q3141)
+Melbourne,distance_from_coast,22.2,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Melbourne,avg_income,64120,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Auckland,bbox (lat_min..long_max),"-37.0121,-36.6921,174.6032,174.9232","OpenStreetMap Nominatim search 'Auckland, New Zealand' (n292806332); OSM Nominatim place node (point +/-0.16 deg box, not a boundary)"
+Auckland,altitude,79,worldatlas.com point value; low confidence (Wikidata's 196 m is Mt Eden summit)
+Auckland,population,1470100,"Stats NZ estimate, 30 Jun 2020, urban area (Wikidata Q37100)"
+Auckland,area,605.67,"Urban area, Wikipedia Auckland infobox"
+Auckland,distance_from_coast,4.7,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Auckland,avg_income,46630,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Rabat,bbox (lat_min..long_max),"33.8964,34.0378,-6.9306,-6.7615","OpenStreetMap Nominatim search 'Rabat, Morocco' (r2799215); OSM boundary (Pachalik de Rabat)"
+Rabat,altitude,53,Wikipedia 'List of cities by elevation' (notional city elevation)
+Rabat,population,515619,HCP 2024 census (Wikipedia infobox)
+Rabat,area,117,Wikipedia Rabat infobox
+Rabat,distance_from_coast,5.0,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Rabat,avg_income,4360,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Osaka,bbox (lat_min..long_max),"34.5862,34.7688,135.31,135.5992","OpenStreetMap Nominatim search 'Osaka, Japan' (r358674); OSM boundary (city)"
+Osaka,altitude,20,Wikidata Q35765 (P2044 elevation)
+Osaka,population,2816247,"Osaka City estimate, Oct 2025 (Wikipedia infobox)"
+Osaka,area,225.21,Wikipedia Osaka infobox
+Osaka,distance_from_coast,0.7,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Osaka,avg_income,38340,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Abidjan,bbox (lat_min..long_max),"5.2209,5.6363,-4.2941,-3.7177","OpenStreetMap Nominatim search 'Abidjan, Cote d'Ivoire' (r3377982); OSM boundary (autonomous district)"
+Abidjan,altitude,18,Wikipedia Abidjan infobox (elevation_m)
+Abidjan,population,6321017,INS 2021 census (Wikipedia infobox)
+Abidjan,area,2119,Wikipedia Abidjan infobox
+Abidjan,distance_from_coast,20.4,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Abidjan,avg_income,2780,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Kigali,bbox (lat_min..long_max),"-2.0798,-1.7796,29.9795,30.2799","OpenStreetMap Nominatim search 'Kigali, Rwanda' (r1708283); OSM boundary"
+Kigali,altitude,1567,Wikipedia 'List of cities by elevation' (notional city elevation)
+Kigali,population,1745555,NISR 2022 census (Wikipedia infobox)
+Kigali,area,730,Wikipedia Kigali infobox
+Kigali,distance_from_coast,1052.3,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Kigali,avg_income,1150,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Lusaka,bbox (lat_min..long_max),"-15.5763,-15.2563,28.1218,28.4418","OpenStreetMap Nominatim search 'Lusaka, Zambia' (n27564994); OSM Nominatim place node (point +/-0.16 deg box, not a boundary)"
+Lusaka,altitude,1270,Wikipedia 'List of cities by elevation' (notional city elevation)
+Lusaka,population,2204059,ZamStats 2022 census (Wikipedia infobox)
+Lusaka,area,418,Wikipedia Lusaka infobox
+Lusaka,distance_from_coast,822.6,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Lusaka,avg_income,1200,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Baghdad,bbox (lat_min..long_max),"33.1798,33.4868,44.1846,44.57","OpenStreetMap Nominatim search 'Baghdad, Iraq' (r5638803); OSM boundary (municipality)"
+Baghdad,altitude,40,Wikipedia 'List of cities by elevation' (notional city elevation)
+Baghdad,population,7837463,2024 census (citypopulation.de via Wikipedia infobox)
+Baghdad,area,673,Wikidata Q1530
+Baghdad,distance_from_coast,502.1,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Baghdad,avg_income,5690,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Tashkent,bbox (lat_min..long_max),"41.1577,41.4225,69.1218,69.5259","OpenStreetMap Nominatim search 'Tashkent, Uzbekistan' (r2216724); OSM boundary"
+Tashkent,altitude,459,Wikipedia 'List of cities by elevation' (notional city elevation)
+Tashkent,population,3164030,"Statistics Agency, 1 Oct 2025 (Wikipedia infobox)"
+Tashkent,area,631.29,Wikipedia Tashkent infobox
+Tashkent,distance_from_coast,1765.4,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Tashkent,avg_income,3670,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Phnom Penh,bbox (lat_min..long_max),"11.4201,11.735,104.7204,105.0374","OpenStreetMap Nominatim search 'Phnom Penh, Cambodia' (r2199033); OSM boundary"
+Phnom Penh,altitude,15,Wikipedia 'List of cities by elevation' (notional city elevation)
+Phnom Penh,population,2352851,NIS 2019 census (Wikipedia infobox)
+Phnom Penh,area,679,Wikipedia Phnom Penh infobox
+Phnom Penh,distance_from_coast,132.3,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Phnom Penh,avg_income,2750,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Asuncion,bbox (lat_min..long_max),"-25.44,-25.12,-57.7944,-57.4744","OpenStreetMap Nominatim search 'Asuncion, Paraguay' (n249854726); OSM Nominatim place node (point +/-0.16 deg box, not a boundary)"
+Asuncion,altitude,54,Wikipedia 'List of cities by elevation' (notional city elevation)
+Asuncion,population,462241,INE 2022 census (Wikipedia infobox)
+Asuncion,area,117,Wikipedia Asuncion infobox
+Asuncion,distance_from_coast,816.2,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Asuncion,avg_income,6750,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+San Jose,bbox (lat_min..long_max),"9.8073,9.9926,-84.1858,-83.9473","OpenStreetMap Nominatim search 'San Jose, Costa Rica' (r19827540); OSM boundary"
+San Jose,altitude,1146,Wikipedia 'List of cities by elevation' (notional city elevation)
+San Jose,population,352381,2022 (citypopulation.de via Wikipedia infobox)
+San Jose,area,44.62,Wikipedia San Jose infobox (canton)
+San Jose,distance_from_coast,51.5,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+San Jose,avg_income,17930,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Sofia,bbox (lat_min..long_max),"42.558,42.8643,23.168,23.6216","OpenStreetMap Nominatim search 'Sofia, Bulgaria' (r4283101); OSM boundary"
+Sofia,altitude,591,Wikipedia 'List of cities by elevation' (notional city elevation)
+Sofia,population,1240528,"NSI, 31 Dec 2025 (Wikipedia infobox)"
+Sofia,area,500,Wikipedia Sofia infobox
+Sofia,distance_from_coast,214.2,"Computed (same method as original): km from bbox centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; largest connected water body = ocean, so lakes do not count)"
+Sofia,avg_income,17780,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Houston,altitude,32.0,Wikipedia infobox
+Houston,population,2397315.0,Census Bureau 2025 estimate (Wikipedia infobox)
+Houston,area,1658.73,"Land area, Wikipedia infobox"
+Houston,distance_from_coast,36.5,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Houston,avg_income,88810.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Houston,bbox (lat_min..long_max),"29.5967,29.9167,-95.5253,-95.2053","Wikipedia coordinates (29.75667, -95.36528) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Houston"
+Dallas,altitude,147.0,Wikipedia infobox
+Dallas,population,1329491.0,Census Bureau 2025 estimate (Wikipedia infobox)
+Dallas,area,879.56,"Land area, Wikipedia infobox"
+Dallas,distance_from_coast,387.8,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Dallas,avg_income,88810.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Dallas,bbox (lat_min..long_max),"32.6192,32.9392,-96.9689,-96.6489","Wikipedia coordinates (32.77917, -96.80889) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Dallas"
+Phoenix,altitude,331.0,Wikipedia infobox
+Phoenix,population,1665481.0,Census Bureau 2025 estimate (Wikipedia infobox)
+Phoenix,area,1342.3,"Land area, Wikipedia infobox"
+Phoenix,distance_from_coast,264.1,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Phoenix,avg_income,88810.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Phoenix,bbox (lat_min..long_max),"33.2883,33.6083,-112.2339,-111.9139","Wikipedia coordinates (33.44833, -112.07389) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Phoenix,_Arizona"
+Philadelphia,altitude,12.0,Wikipedia infobox
+Philadelphia,population,1574281.0,Census Bureau 2025 estimate (Wikipedia infobox)
+Philadelphia,area,347.98,"Land area, Wikipedia infobox"
+Philadelphia,distance_from_coast,27.9,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Philadelphia,avg_income,88810.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Philadelphia,bbox (lat_min..long_max),"39.7928,40.1128,-75.3236,-75.0036","Wikipedia coordinates (39.9528, -75.1636) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Philadelphia"
+Denver,altitude,1610.0,Wikipedia infobox
+Denver,population,740613.0,Census Bureau 2025 estimate (Wikipedia infobox)
+Denver,area,396.463,"Land area, Wikipedia infobox"
+Denver,distance_from_coast,1204.0,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Denver,avg_income,88810.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Denver,bbox (lat_min..long_max),"39.58,39.9,-105.15,-104.83","Wikipedia coordinates (39.74, -104.99) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Denver"
+Miami,altitude,2.1,Wikipedia infobox (7 ft)
+Miami,population,489812.0,Census Bureau 2025 estimate (Wikipedia infobox)
+Miami,area,93.23,"Land area, Wikipedia infobox"
+Miami,distance_from_coast,1.5,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Miami,avg_income,88810.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Miami,bbox (lat_min..long_max),"25.6142,25.9342,-80.3536,-80.0336","Wikipedia coordinates (25.77417, -80.19361) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Miami"
+Atlanta,altitude,320.0,Wikipedia infobox
+Atlanta,population,529110.0,Census Bureau 2025 estimate (Wikipedia infobox)
+Atlanta,area,350.48,"Land area, Wikipedia infobox"
+Atlanta,distance_from_coast,364.7,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Atlanta,avg_income,88810.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Atlanta,bbox (lat_min..long_max),"33.5889,33.9089,-84.55,-84.23","Wikipedia coordinates (33.74889, -84.39) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Atlanta"
+Boston,altitude,14.0,Wikipedia infobox (Logan Airport 5.8 m)
+Boston,population,672973.0,Census Bureau 2025 estimate (Wikipedia infobox)
+Boston,area,125.2,"Land area, Wikipedia infobox"
+Boston,distance_from_coast,4.9,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Boston,avg_income,88810.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Boston,bbox (lat_min..long_max),"42.2003,42.5203,-71.2178,-70.8978","Wikipedia coordinates (42.36028, -71.05778) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Boston"
+Seattle,altitude,45.0,Wikipedia page
+Seattle,population,784777.0,Census Bureau 2025 estimate (Wikipedia infobox)
+Seattle,area,217.54,"Land area, Wikipedia infobox"
+Seattle,distance_from_coast,1.6,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Seattle,avg_income,88810.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Seattle,bbox (lat_min..long_max),"47.4439,47.7639,-122.49,-122.17","Wikipedia coordinates (47.60389, -122.33) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Seattle"
+Guangzhou,altitude,21.0,Wikipedia infobox
+Guangzhou,population,18676605.0,"2020 census, city (Wikipedia infobox)"
+Guangzhou,area,7434.4,"City admin area, Wikipedia infobox"
+Guangzhou,distance_from_coast,28.1,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Guangzhou,avg_income,14230.0,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Guangzhou,bbox (lat_min..long_max),"22.97,23.29,113.1,113.42","Wikipedia coordinates (23.13, 113.26) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Guangzhou"
+Shenzhen,altitude,63.0,Wikipedia climate table (station elevation); infobox gives 0-943.7 m range
+Shenzhen,population,17560000.0,"2020 permanent population, city (Wikipedia infobox)"
+Shenzhen,area,1997,"City area, Wikipedia infobox"
+Shenzhen,distance_from_coast,5.0,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Shenzhen,avg_income,14230.0,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Shenzhen,bbox (lat_min..long_max),"22.3867,22.7067,113.8944,114.2144","Wikipedia coordinates (22.54667, 114.05444) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Shenzhen"
+Chengdu,altitude,500.0,Wikipedia infobox
+Chengdu,population,20937757.0,"2020 census, sub-provincial city (Wikipedia infobox)"
+Chengdu,area,14378.18,"City admin area, Wikipedia infobox"
+Chengdu,distance_from_coast,1079.5,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Chengdu,avg_income,14230.0,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Chengdu,bbox (lat_min..long_max),"30.5,30.82,103.9033,104.2233","Wikipedia coordinates (30.66, 104.06333) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Chengdu"
+Wuhan,altitude,24.0,Wikipedia climate box (not in infobox)
+Wuhan,population,13739000.0,"2022, sub-provincial city (Wikipedia infobox)"
+Wuhan,area,8494.41,"City admin area, Wikipedia infobox"
+Wuhan,distance_from_coast,575.3,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Wuhan,avg_income,14230.0,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Wuhan,bbox (lat_min..long_max),"30.435,30.755,114.1375,114.4575","Wikipedia coordinates (30.595, 114.2975) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Wuhan"
+Lhasa,altitude,3656.0,Wikipedia infobox
+Lhasa,population,464736.0,"2020, Chengguan district/urban area (Wikipedia infobox)"
+Lhasa,area,525,"Chengguan district area, Wikipedia infobox"
+Lhasa,distance_from_coast,761.5,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Lhasa,avg_income,14230.0,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Lhasa,bbox (lat_min..long_max),"29.4939,29.8139,90.9575,91.2775","Wikipedia coordinates (29.6539, 91.1175) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Lhasa"
+Urumqi,altitude,860.0,Wikipedia infobox
+Urumqi,population,4054000.0,"2020 census, prefecture-level city (Wikipedia infobox)"
+Urumqi,area,14577,"City admin area, Wikipedia infobox"
+Urumqi,distance_from_coast,2356.1,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Urumqi,avg_income,14230.0,"World Bank Atlas GNI per capita, 2025, NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Urumqi,bbox (lat_min..long_max),"43.6625,43.9825,87.4525,87.7725","Wikipedia coordinates (43.8225, 87.6125) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/%C3%9Cr%C3%BCmqi"
+Kolkata,altitude,9.0,Wikipedia infobox
+Kolkata,population,6577000.0,2025 estimate (Wikipedia infobox)
+Kolkata,area,206.08,"City area, Wikipedia infobox"
+Kolkata,distance_from_coast,46.6,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Kolkata,avg_income,2760.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Kolkata,bbox (lat_min..long_max),"22.4075,22.7275,88.21,88.53","Wikipedia coordinates (22.5675, 88.37) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Kolkata"
+Tijuana,altitude,20.0,Wikipedia infobox
+Tijuana,population,1810645.0,2020 census (Wikipedia infobox; note says municipality)
+Tijuana,area,637,"City area, Wikipedia infobox"
+Tijuana,distance_from_coast,8.7,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Tijuana,avg_income,13730.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Tijuana,bbox (lat_min..long_max),"32.365,32.685,-117.1933,-116.8733","Wikipedia coordinates (32.525, -117.03333) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Tijuana"
+Bengaluru,altitude,920.0,Wikipedia infobox (text says ~900 m)
+Bengaluru,population,8443675.0,"2011 census, city (Wikipedia infobox)"
+Bengaluru,area,741,"City corporation area, Wikipedia infobox"
+Bengaluru,distance_from_coast,266.8,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Bengaluru,avg_income,2760.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Bengaluru,bbox (lat_min..long_max),"12.8189,13.1389,77.4317,77.7517","Wikipedia coordinates (12.97889, 77.59167) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Bengaluru"
+Chennai,altitude,7.0,Wikipedia infobox
+Chennai,population,6748026.0,"2011 census, expanded city limits (Wikipedia infobox)"
+Chennai,area,426,"Expanded city area, Wikipedia infobox"
+Chennai,distance_from_coast,2.1,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Chennai,avg_income,2760.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Chennai,bbox (lat_min..long_max),"12.9225,13.2425,80.115,80.435","Wikipedia coordinates (13.0825, 80.275) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Chennai"
+Hyderabad,altitude,536.0,Wikipedia infobox
+Hyderabad,population,6809970.0,"2011 census, city limits (Wikipedia infobox)"
+Hyderabad,area,650,"Greater Hyderabad Municipal Corporation area per article text (infobox gives unexplained 2,053)"
+Hyderabad,distance_from_coast,270.4,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Hyderabad,avg_income,2760.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Hyderabad,bbox (lat_min..long_max),"17.2017,17.5217,78.3147,78.6347","Wikipedia coordinates (17.3617, 78.4747) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Hyderabad"
+Jaipur,altitude,431.0,Wikipedia infobox
+Jaipur,population,3046163.0,"2011 census, municipal corporation (Wikipedia infobox)"
+Jaipur,area,484.64,Wikipedia infobox (article text gives 467)
+Jaipur,distance_from_coast,613.9,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Jaipur,avg_income,2760.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Jaipur,bbox (lat_min..long_max),"26.755,27.075,75.66,75.98","Wikipedia coordinates (26.915, 75.82) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Jaipur"
+Brasilia,altitude,1172.0,"Wikipedia infobox (text says ~1,000 m)"
+Brasilia,population,2817381.0,2022 IBGE census (article text)
+Brasilia,area,5802,"Federal capital, Wikipedia infobox"
+Brasilia,distance_from_coast,878.0,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Brasilia,avg_income,10550.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Brasilia,bbox (lat_min..long_max),"-15.9539,-15.6339,-48.0428,-47.7228","Wikipedia coordinates (-15.79389, -47.88278) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Bras%C3%ADlia"
+Salvador,altitude,8.0,Wikipedia infobox
+Salvador,population,2417678.0,2022 IBGE census (Wikipedia article)
+Salvador,area,693,"Municipality, Wikipedia infobox"
+Salvador,distance_from_coast,4.4,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Salvador,avg_income,10550.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Salvador,bbox (lat_min..long_max),"-13.1347,-12.8147,-38.6367,-38.3167","Wikipedia coordinates (-12.97472, -38.47667) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Salvador,_Bahia"
+Belo Horizonte,altitude,852.0,Wikipedia infobox and climate section
+Belo Horizonte,population,2315560.0,2022 IBGE census (Wikipedia article)
+Belo Horizonte,area,331.354,"Municipality, Wikipedia infobox"
+Belo Horizonte,distance_from_coast,320.6,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Belo Horizonte,avg_income,10550.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Belo Horizonte,bbox (lat_min..long_max),"-20.077,-19.757,-44.093,-43.773","Wikipedia coordinates (-19.917, -43.933) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Belo_Horizonte"
+Manaus,altitude,92.0,Wikipedia infobox
+Manaus,population,2145444.0,"2022 IBGE census, municipality (Wikipedia article)"
+Manaus,area,427,"Urban area, Wikipedia infobox (municipality is 11,401 km2, mostly forest)"
+Manaus,distance_from_coast,1009.9,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Manaus,avg_income,10550.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Manaus,bbox (lat_min..long_max),"-3.2789,-2.9589,-60.1817,-59.8617","Wikipedia coordinates (-3.1189, -60.0217) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Manaus"
+Calgary,altitude,1045.0,Wikipedia infobox
+Calgary,population,1306784.0,"2021 census, Statistics Canada (Wikipedia infobox)"
+Calgary,area,820.62,"Land area 2021, Wikipedia infobox"
+Calgary,distance_from_coast,658.9,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Calgary,avg_income,56420.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Calgary,bbox (lat_min..long_max),"50.8875,51.2075,-114.2225,-113.9025","Wikipedia coordinates (51.0475, -114.0625) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Calgary"
+Ottawa,altitude,74.0,Wikipedia List of capital cities by elevation (74 m)
+Ottawa,population,1068821.0,"2021 census, urban area (Wikipedia infobox)"
+Ottawa,area,549.49,"Urban area, Wikipedia infobox (city amalgamation is 2,790 km2, mostly rural)"
+Ottawa,distance_from_coast,391.3,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Ottawa,avg_income,56420.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Ottawa,bbox (lat_min..long_max),"45.2647,45.5847,-75.855,-75.535","Wikipedia coordinates (45.42472, -75.695) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Ottawa"
+Brisbane,altitude,32.0,Wikipedia infobox
+Brisbane,population,2833524.0,"ABS, Greater Brisbane, June 2025 (Wikipedia infobox)"
+Brisbane,area,15842,"Greater Brisbane, Wikipedia infobox"
+Brisbane,distance_from_coast,13.1,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Brisbane,avg_income,64120.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Brisbane,bbox (lat_min..long_max),"-27.6278,-27.3078,152.8681,153.1881","Wikipedia coordinates (-27.46778, 153.02806) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Brisbane"
+Sapporo,altitude,29.0,Wikipedia article text (climate table gives 17.4 m)
+Sapporo,population,1964034.0,"2025, designated city (Wikipedia infobox)"
+Sapporo,area,1121.26,"City area, Wikipedia infobox"
+Sapporo,distance_from_coast,15.4,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Sapporo,avg_income,38340.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Sapporo,bbox (lat_min..long_max),"42.9019,43.2219,141.1944,141.5144","Wikipedia coordinates (43.06194, 141.35444) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Sapporo"
+Munich,altitude,520.0,Wikipedia infobox
+Munich,population,1505005.0,"31 Dec 2024, city proper (Wikipedia infobox)"
+Munich,area,310.71,"City area, Wikipedia infobox"
+Munich,distance_from_coast,293.5,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Munich,avg_income,60200.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Munich,bbox (lat_min..long_max),"47.9775,48.2975,11.415,11.735","Wikipedia coordinates (48.1375, 11.575) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Munich"
+Valencia,altitude,15.0,Wikipedia infobox (climate table says 11 m)
+Valencia,population,824340.0,"2024, municipality (Wikipedia infobox)"
+Valencia,area,134.65,"Municipality, Wikipedia infobox"
+Valencia,distance_from_coast,5.0,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Valencia,avg_income,37120.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Valencia,bbox (lat_min..long_max),"39.31,39.63,-0.5364,-0.2164","Wikipedia coordinates (39.47, -0.37639) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Valencia"
+Naples,altitude,99.8,Wikipedia infobox
+Naples,population,905050.0,Administrative limits (Wikipedia infobox)
+Naples,area,119.02,"Total area, Wikipedia infobox"
+Naples,distance_from_coast,1.6,"Computed: km from point-coordinate centroid to nearest ocean/sea cell (global-land-mask ~1 km grid; tidal bays count, lakes do not)"
+Naples,avg_income,42080.0,"World Bank Atlas GNI per capita, 2025 (UAE: 2024), NATIONAL figure used as proxy - via Wikipedia 'List of countries by GNI (nominal) per capita'"
+Naples,bbox (lat_min..long_max),"40.6758,40.9958,14.0886,14.4086","Wikipedia coordinates (40.8358, 14.2486) +/-0.16 deg - point-based box; page: https://en.wikipedia.org/wiki/Naples"
