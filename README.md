@@ -3,6 +3,7 @@
 Code and data for our IEEE-format paper on how income and geography relate to internet speed and latency, at two scales: **208 countries** and **132 cities**.
 
 **Authors:** Bello Muhammed Abdumumin, Rachid Ballouz, Saad Benmaalla, Rayane Rechak (Al Akhawayn University, Ifrane, Morocco)
+**Supervisor:** Dr. Yousra Chtouki (Al Akhawayn University, Ifrane, Morocco)
 
 - Paper: https://www.overleaf.com/project/6ace3ed3dd2598b455b8e1ef
 - City and country dataset (Kaggle): https://www.kaggle.com/datasets/rayanerechak1/internet-speed-economy-geography-dataset
